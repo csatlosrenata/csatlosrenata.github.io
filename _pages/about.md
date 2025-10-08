@@ -15,7 +15,7 @@ Csatlos Renata-Laura, IT student in  UMFST G.E Palade Tg. Mures.
 My first experience with programming was in high school, where I learned C++. Also I graduated from Petru Maior College with a mathematics-informatics profile.
 
 Last summer I participated in an internship at Aprilred, where I created a mobile app using Flutter.
-
+---
 # Web labs
 
 <a href="{{'/lab1/' | relative_url}}" class="btn">Sakktábla-Labor1</a>

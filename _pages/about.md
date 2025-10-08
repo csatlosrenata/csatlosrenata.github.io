@@ -14,4 +14,4 @@ My first experience with programming was in high school, where I learned C++. Al
 
 Last summer I participated in an internship at Aprilred, where I created a mobile app using Flutter.
 
-<a href="{{'/lab1/' | relative_url}}" class="btn">Sakktábla-Labor1</a>
+<a href="{{'/_pages/lab1.html/' | relative_url}}" class="btn">Sakktábla-Labor1</a>
